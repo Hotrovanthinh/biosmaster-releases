@@ -1,12 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.25",
-    "date": "2026-11-26",
-    "notes": "Tạo mã mở khóa BIOS/HDD: thêm tab Tạo mã tổng hợp trong Công cụ và tab Tạo mã mở khóa riêng ở các hãng Dell, HP, ASUS, Acer, Fujitsu và Samsung.\nNhận diện hãng BIOS: cải thiện độ chính xác tự nhận diện khi nạp tệp, giảm nhận nhầm giữa các hãng và hỗ trợ tốt hơn ảnh BIOS chia đôi chip.\nTab Lenovo: sửa lỗi đọc lệch UUID trên một số tệp BIOS ThinkPad.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.25/BiosMaster.exe",
-    "sha256": "a87878c647a1f83d71ac959e51bbded011ea5e5d39aa3226c93f7a3023d6984b",
-    "size": 21654016,
-    "notes_en": "BIOS/HDD unlock code generator: added the unified Generator tab under Tools along with dedicated Unlock Code tabs for Dell, HP, ASUS, Acer, Fujitsu, and Samsung.\nBIOS vendor detection: improved automatic brand detection accuracy when loading dumps, reducing cross-brand misidentification and better handling split-chip images.\nLenovo tab: fixed an issue where UUID values on certain ThinkPad dumps were read with a leading offset."
+    "version": "1.3.26",
+    "date": "2026-11-30",
+    "notes": "Dựng lại BIOS: thêm chức năng Dựng lại BIOS cho các tab Lenovo, ASUS và Acer — thay vùng BIOS bằng bản của gói hãng, giữ lại dữ liệu máy, sửa vùng ME và chip EC (máy 2 chip).\nTab Clean ME / Rebuild: làm sạch và dựng lại vùng quản lý ME/CSME, tự tra và tải gói firmware chính hãng cho nhiều dòng máy ngay trong ứng dụng.\nTải firmware đa hãng: tra cứu và tải danh sách phiên bản BIOS/ME chính hãng cho Dell, HP, Lenovo, ASUS, Acer, Surface... thuận tiện hơn.\nỔn định & sửa lỗi: khắc phục một số lỗi khi dựng lại BIOS và xử lý tệp có tên đặc biệt.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.26/BiosMaster.exe",
+    "sha256": "5086b0bebb40e3404e49093681ff147095f20b19d73a88de8efcc43e22dc3aca",
+    "size": 22583808
   }
 }
