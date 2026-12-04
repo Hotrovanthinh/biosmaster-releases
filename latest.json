@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.27",
-    "date": "2026-12-01",
-    "notes": "ASUS mở khóa BIOS: thêm chức năng mở khóa dạng AMITSESetup (xóa mật khẩu Admin/Boot), lưu tệp *_unlocked; ô Mật khẩu BIOS tự hiện ở thẻ DMI khi nạp tệp có mật khẩu.\nNhẹ và mượt hơn: tối ưu dựng giao diện khi cần (giảm bộ nhớ và số đối tượng cửa sổ, mở tab nhanh hơn khi dùng nhiều hãng).\nThông báo đồng bộ: các hộp thoại lưu/mở khóa xong giữa các tab dùng chung một kiểu nhất quán.\nỔn định & sửa lỗi: dọn và chuẩn hóa từ điển ngôn ngữ, sửa vài chỗ hiển thị.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.27/BiosMaster.exe",
-    "sha256": "97fff1369c9366b7371f79a459ea717d99d401453d276fff987361e604144b6b",
-    "size": 22798848
+    "version": "1.3.28",
+    "date": "2026-12-05",
+    "notes": "Đọc mật khẩu BIOS mạnh hơn: nhận thêm nhiều kiểu lưu mật khẩu trên máy AMI/ASUS/Acer; thẻ thông tin hiện thêm Mật khẩu BIOS (ASUS, Acer) và Cấu trúc dump (ASUS).\nDựng lại BIOS ASUS: nhận thêm gói firmware đóng gói đặc biệt; hộp thoại Dựng lại OEM tự khớp vùng ME và đối chiếu thuận tiện hơn.\nTải công cụ ổn định hơn: xử lý tốt trường hợp lỗi chứng chỉ mạng khi tải gói bổ trợ.\nỔn định & sửa lỗi: chuẩn hóa từ điển ngôn ngữ (Việt/Anh), sửa hiển thị trường Mật khẩu BIOS trên tab Acer và vài chỗ khác.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.28/BiosMaster.exe",
+    "sha256": "5cc05feea693a0bfbec4bf8759d5715f9842211fbd06a303487acb3a5a129988",
+    "size": 23073792
   }
 }
