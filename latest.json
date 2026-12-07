@@ -5,8 +5,8 @@
     "date": "2026-12-07",
     "notes": "Thêm Dựng lại BIOS cho ASUS và Acer: thay vùng BIOS bằng bản của hãng, giữ nguyên định danh máy (serial, mã máy, khóa Windows).\nHỗ trợ máy nền tảng AMD và dọn vùng NVRAM đa chuẩn nhiều hãng.\nThêm trình xem/sửa SMBIOS–DMI; hiển thị cấu trúc dump và cắt phần dư thừa.\nNhiều cải thiện ổn định và sửa lỗi.",
     "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.29/BiosMaster.exe",
-    "sha256": "e62b50801705f7075983ba998a5c79c1f6b16a109e271fda315fb23d37b0b110",
-    "size": 23596032,
-    "notes_en": "Added BIOS Rebuild for ASUS and Acer: replace the BIOS region with the vendor's version while keeping the machine's identity.\nAdded support for AMD-platform machines and multi-standard NVRAM cleaning.\nAdded an SMBIOS–DMI viewer/editor; shows dump structure and trims excess data.\nMany stability improvements and bug fixes."
+    "sha256": "af3e0d182ca9b6a13339a768a636ae4a721b5012d61bb62d937ad1f27320669e",
+    "size": 23596544,
+    "notes_en": "Add BIOS Rebuild for ASUS and Acer: replace the BIOS area with the manufacturer's version, keeping the device identifier (serial, device code, Windows key) intact.\nSupports AMD platform machines and cleans multi-brand NVRAM areas.\nAdd SMBIOS–DMI viewer/editor; show the dump structure and cut the excess.\nMany stability improvements and bug fixes."
   }
 }
