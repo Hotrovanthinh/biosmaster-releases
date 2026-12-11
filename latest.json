@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.29",
-    "date": "2026-12-07",
-    "notes": "Thêm Dựng lại BIOS cho ASUS và Acer: thay vùng BIOS bằng bản của hãng, giữ nguyên định danh máy (serial, mã máy, khóa Windows).\nHỗ trợ máy nền tảng AMD và dọn vùng NVRAM đa chuẩn nhiều hãng.\nThêm trình xem/sửa SMBIOS–DMI; hiển thị cấu trúc dump và cắt phần dư thừa.\nNhiều cải thiện ổn định và sửa lỗi.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.29/BiosMaster.exe",
-    "sha256": "af3e0d182ca9b6a13339a768a636ae4a721b5012d61bb62d937ad1f27320669e",
-    "size": 23596544,
-    "notes_en": "Add BIOS Rebuild for ASUS and Acer: replace the BIOS area with the manufacturer's version, keeping the device identifier (serial, device code, Windows key) intact.\nSupports AMD platform machines and cleans multi-brand NVRAM areas.\nAdd SMBIOS–DMI viewer/editor; show the dump structure and cut the excess.\nMany stability improvements and bug fixes."
+    "version": "1.3.30",
+    "date": "2026-12-11",
+    "notes": "Dựng lại BIOS HP đời cũ giữ đủ thông tin định danh máy, hết cảnh báo \"chưa ở trạng thái committed\" và tự chọn đúng biến thể gói theo máy.\nSửa trực tiếp thông tin máy (SKU, MAC GbE) ổn định hơn và hết treo khi sửa nhanh liên tục; thêm Chuyển DMI cho HP.\nThêm chức năng Gỡ Absolute / Computrace và dấu vết Windows Autopilot trên Dell, HP, Lenovo, ASUS, Acer, Surface, Fujitsu.\nGiao diện các hộp thoại Dựng lại gọn gàng hơn (tự ẩn thanh cuộn, thu gọn Nâng cao) kèm nhiều nâng cấp ổn định.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.30/BiosMaster.exe",
+    "sha256": "f4c70d362f558f55a7bafebb5be5368ad48328979dace12c16e6eb4e70f19ed6",
+    "size": 24263168,
+    "notes_en": "Rebuild BIOS on older HP machines now keeps full machine identity and no longer shows the \"not in committed state\" warning, and auto-selects the correct package variant for the machine.\nEditing machine info directly (SKU, MAC GbE) is more stable and no longer freezes during rapid, continuous edits; added DMI Transfer for HP.\nNew option to remove Absolute / Computrace tracking and Windows Autopilot traces on Dell, HP, Lenovo, ASUS, Acer, Surface, Fujitsu.\nThe Rebuild dialogs have a cleaner interface (auto-hiding scrollbars, collapsed Advanced, wider windows) with more tooltips."
   }
 }
