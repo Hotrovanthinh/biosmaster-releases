@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.30",
-    "date": "2026-12-11",
-    "notes": "Dựng lại BIOS HP đời cũ giữ đủ thông tin định danh máy, hết cảnh báo \"chưa ở trạng thái committed\" và tự chọn đúng biến thể gói theo máy.\nSửa trực tiếp thông tin máy (SKU, MAC GbE) ổn định hơn và hết treo khi sửa nhanh liên tục; thêm Chuyển DMI cho HP.\nThêm chức năng Gỡ Absolute / Computrace và dấu vết Windows Autopilot trên Dell, HP, Lenovo, ASUS, Acer, Surface, Fujitsu.\nGiao diện các hộp thoại Dựng lại gọn gàng hơn (tự ẩn thanh cuộn, thu gọn Nâng cao) kèm nhiều nâng cấp ổn định.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.30/BiosMaster.exe",
-    "sha256": "f4c70d362f558f55a7bafebb5be5368ad48328979dace12c16e6eb4e70f19ed6",
-    "size": 24263168,
-    "notes_en": "Rebuild BIOS on older HP machines now keeps full machine identity and no longer shows the \"not in committed state\" warning, and auto-selects the correct package variant for the machine.\nEditing machine info directly (SKU, MAC GbE) is more stable and no longer freezes during rapid, continuous edits; added DMI Transfer for HP.\nNew option to remove Absolute / Computrace tracking and Windows Autopilot traces on Dell, HP, Lenovo, ASUS, Acer, Surface, Fujitsu.\nThe Rebuild dialogs have a cleaner interface (auto-hiding scrollbars, collapsed Advanced, wider windows) with more tooltips."
+    "version": "1.3.31",
+    "date": "2026-12-14",
+    "notes": "Khắc phục lỗi hiếm gặp khi Sửa ME có thể làm máy không lên nguồn trên các dòng dùng chung (ASUS, Acer, Lenovo, MSI, Samsung, Fujitsu).\nGiữ DMI trên ASUS bảo toàn đầy đủ hơn thông tin định danh máy.\nĐồng bộ giao diện Dựng lại BIOS mọi hãng: ưu tiên nguồn ME (gói hãng → kho offline → kho online), nút bấm rõ ràng và an toàn hơn, nhãn CLEAN ME / DỰNG LẠI theo lựa chọn.\nKho ME offline ghi nhớ đường dẫn và tự dò bản khớp máy; hộp thoại hoàn tất đồng nhất mọi hãng (hỏi mở thư mục, nút chỉ hiện khi có kết quả).",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.31/BiosMaster.exe",
+    "sha256": "cdc7bb58efadebc5ae39482fb5f01ee4b5f20998cd83e3f08fc6d5b280d7cfe7",
+    "size": 24470528,
+    "notes_en": "Fixes a rare issue where ME Repair could leave a machine unable to power on, on shared-workflow lines (ASUS, Acer, Lenovo, MSI, Samsung, Fujitsu).\nKeep DMI on ASUS now preserves machine identity information more completely.\nUnified BIOS Rebuild interface across all brands: a clear ME source priority (vendor package → offline store → online store), clearer and safer buttons, and a CLEAN ME / REBUILD label that follows your choice.\nThe offline ME store remembers its folder and auto-finds the machine-matching image; a consistent completion dialog across all brands (asks to open the folder; buttons appear only once a result exists)."
   }
 }
