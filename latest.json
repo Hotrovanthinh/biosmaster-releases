@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.31",
-    "date": "2026-12-14",
-    "notes": "Khắc phục lỗi hiếm gặp khi Sửa ME có thể làm máy không lên nguồn trên các dòng dùng chung (ASUS, Acer, Lenovo, MSI, Samsung, Fujitsu).\nGiữ DMI trên ASUS bảo toàn đầy đủ hơn thông tin định danh máy.\nĐồng bộ giao diện Dựng lại BIOS mọi hãng: ưu tiên nguồn ME (gói hãng → kho offline → kho online), nút bấm rõ ràng và an toàn hơn, nhãn CLEAN ME / DỰNG LẠI theo lựa chọn.\nKho ME offline ghi nhớ đường dẫn và tự dò bản khớp máy; hộp thoại hoàn tất đồng nhất mọi hãng (hỏi mở thư mục, nút chỉ hiện khi có kết quả).",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.31/BiosMaster.exe",
-    "sha256": "cdc7bb58efadebc5ae39482fb5f01ee4b5f20998cd83e3f08fc6d5b280d7cfe7",
-    "size": 24470528,
-    "notes_en": "Fixes a rare issue where ME Repair could leave a machine unable to power on, on shared-workflow lines (ASUS, Acer, Lenovo, MSI, Samsung, Fujitsu).\nKeep DMI on ASUS now preserves machine identity information more completely.\nUnified BIOS Rebuild interface across all brands: a clear ME source priority (vendor package → offline store → online store), clearer and safer buttons, and a CLEAN ME / REBUILD label that follows your choice.\nThe offline ME store remembers its folder and auto-finds the machine-matching image; a consistent completion dialog across all brands (asks to open the folder; buttons appear only once a result exists)."
+    "version": "1.3.32",
+    "date": "2026-12-18",
+    "notes": "Thêm UEFI Explorer trong tab Công cụ: xem cây cấu trúc firmware đầy đủ theo đúng thứ tự gốc, kèm trình xem/sửa Hex chuyên nghiệp (tìm kiếm, nhảy tới offset, so sánh vùng, xuất/nạp vùng) và kiểm tra bảo mật Boot Guard / Secure Boot.\nTạo mới mục Cài đặt: giờ đây có thể tùy chỉnh màu sắc giao diện theo sở thích và phông chữ, với 19 chủ đề màu sáng & tối; khởi động mượt, hết chớp sáng/tối khi mở cửa sổ và chuyển tab.\nNhận diện và dọn SPD của RAM rộng hơn: thêm LPDDR5 / LPDDR5X và đọc được SPD trong BIOS máy AMD.\nSửa lỗi treo khi cần tải công cụ còn thiếu lúc đang mở hộp thoại Dựng lại BIOS; mọi hộp thông báo/hỏi/tải luôn nổi đúng trên cửa sổ đang mở và trả lại khóa thao tác sau khi đóng.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.32/BiosMaster.exe",
+    "sha256": "ee8879315632cc7c674fc80cad2b40078fd3cf380557b83420f225d505cfc018",
+    "size": 25620992,
+    "notes_en": "New UEFI Explorer in the Tools tab: browse the full firmware structure tree in original order, with a professional Hex viewer/editor (search, go-to offset, region compare, export/import region) and Boot Guard / Secure Boot security checks.\nNew Settings section: you can now customize the interface colors to your liking and the fonts, with 19 light & dark themes; smoother startup with no more light/dark flashing when opening windows or switching tabs.\nBroader RAM SPD detection and cleaning: adds LPDDR5 / LPDDR5X and reads SPD inside AMD BIOS images.\nFixes a hang when a required tool had to be downloaded while the BIOS Rebuild dialog was open; all notification/confirm/download dialogs now float correctly above the current window and restore control after closing."
   }
 }
