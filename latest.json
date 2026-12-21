@@ -1,12 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.32",
-    "date": "2026-12-18",
-    "notes": "Thêm UEFI Explorer trong tab Công cụ: xem cây cấu trúc firmware đầy đủ theo đúng thứ tự gốc, kèm trình xem/sửa Hex chuyên nghiệp (tìm kiếm, nhảy tới offset, so sánh vùng, xuất/nạp vùng) và kiểm tra bảo mật Boot Guard / Secure Boot.\nTạo mới mục Cài đặt: giờ đây có thể tùy chỉnh màu sắc giao diện theo sở thích và phông chữ, với 19 chủ đề màu sáng & tối; khởi động mượt, hết chớp sáng/tối khi mở cửa sổ và chuyển tab.\nNhận diện và dọn SPD của RAM rộng hơn: thêm LPDDR5 / LPDDR5X và đọc được SPD trong BIOS máy AMD.\nSửa lỗi treo khi cần tải công cụ còn thiếu lúc đang mở hộp thoại Dựng lại BIOS; mọi hộp thông báo/hỏi/tải luôn nổi đúng trên cửa sổ đang mở và trả lại khóa thao tác sau khi đóng.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.32/BiosMaster.exe",
-    "sha256": "ee8879315632cc7c674fc80cad2b40078fd3cf380557b83420f225d505cfc018",
-    "size": 25620992,
-    "notes_en": "New UEFI Explorer in the Tools tab: browse the full firmware structure tree in original order, with a professional Hex viewer/editor (search, go-to offset, region compare, export/import region) and Boot Guard / Secure Boot security checks.\nNew Settings section: you can now customize the interface colors to your liking and the fonts, with 19 light & dark themes; smoother startup with no more light/dark flashing when opening windows or switching tabs.\nBroader RAM SPD detection and cleaning: adds LPDDR5 / LPDDR5X and reads SPD inside AMD BIOS images.\nFixes a hang when a required tool had to be downloaded while the BIOS Rebuild dialog was open; all notification/confirm/download dialogs now float correctly above the current window and restore control after closing."
+    "version": "1.3.33",
+    "date": "2026-12-21",
+    "notes": "Thêm chế độ \"MPM dạng mới\" (giữ mật khẩu Admin) cho tab HP và trong Dựng lại BIOS\nChuẩn hóa thêm một số dòng máy cho mở khóa HP G1-G8 và G9/G10, ổn định hơn\nBộ hiệu ứng giao diện mặc định mới mượt mắt khi bật hiệu ứng chuyển động",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.33/BiosMaster.exe",
+    "sha256": "9c3f6dfa21d68f53fb2278baee9f330600db37f7338e11cb21a0868e657a919e",
+    "size": 25763328
   }
 }
