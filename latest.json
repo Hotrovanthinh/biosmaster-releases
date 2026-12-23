@@ -1,11 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.33",
-    "date": "2026-12-21",
-    "notes": "Thêm chế độ \"MPM dạng mới\" (giữ mật khẩu Admin) cho tab HP và trong Dựng lại BIOS\nChuẩn hóa thêm một số dòng máy cho mở khóa HP G1-G8 và G9/G10, ổn định hơn\nBộ hiệu ứng giao diện mặc định mới mượt mắt khi bật hiệu ứng chuyển động",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.33/BiosMaster.exe",
-    "sha256": "9c3f6dfa21d68f53fb2278baee9f330600db37f7338e11cb21a0868e657a919e",
-    "size": 25763328
+    "version": "1.3.34",
+    "date": "2026-12-23",
+    "notes": "HP: thêm nhận diện và sửa chip phụ thứ 2 HP Sure Start 16 MB (đời G5–G8: xóa NVRAM Sure Start, xóa nhật ký FLOG, đồng bộ GbE MAC, giữ nguyên mã ký số), không ảnh hưởng luồng sửa EC G9+ cũ.\nTự động cắt sạch đuôi máy nạp và vùng OTP/Security Register (vd chip GigaDevice GD25R128E dư 3 KB) khi nạp tệp hoặc ghép máy 2 chip mà không cần cắt tay.\nNhận diện hãng BIOS: hỗ trợ gợi ý chuyển đúng tab hãng ngay cả khi thả tệp chip phụ 16 MB (không có Flash Descriptor).\nDell: sửa lỗi khi bật \"Chỉ giữ DMI NVRAM (0E30/0E31)\" giúp giữ chuẩn tên máy và System ID trên nền NVRAM sạch; thêm thanh tiến trình khi đọc ảnh ghép 2 chip / tra danh mục Dell và tự ẩn dòng \"Đang dựng lại...\" sau khi hoàn tất.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.34/BiosMaster.exe",
+    "sha256": "99f795cd7d28796a3e59f141fc7810c59ed3a0ac56b9c375f123b71a14e5e9da",
+    "size": 25862144,
+    "notes_en": "HP: added automatic detection and dedicated repair for 16 MB HP Sure Start secondary chips (G5–G8: clear Sure Start NVRAM, clear FLOG, optional GbE MAC sync while preserving signed regions), keeping the existing G9+ EC repair flow unchanged.\nAutomatically strips programmer trailers and standard OTP/Security Register tails (e.g. GigaDevice GD25R128E +3 KB OTP) on load and dual-chip merge without manual trimming.\nBIOS vendor detection: now prompts to switch to the correct brand tab even when loading a 16 MB secondary chip without a Flash Descriptor.\nDell: fixed \"Keep NVRAM DMI only (0E30/0E31)\" to preserve model name and System ID cleanly on a fresh NVRAM store; added a live progress bar while analyzing merged dual-chip dumps and querying the Dell catalog, and cleared the status line once rebuild completes."
   }
 }
