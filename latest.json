@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.3.38",
-    "date": "2026-12-30",
-    "notes": "- Tab Apple: thêm Dựng lại BIOS MacBook — sửa BIOS hỏng bằng ảnh donor cùng bo mạch mà vẫn giữ số seri / dữ liệu riêng của máy, kèm Clean ME bằng Intel FIT; kho donor offline và online.\n- Dựng lại BIOS máy Intel ME 13–14: giữ đúng cấu hình bo mạch nên máy không còn mất TPM sau khi nạp.\n- Nhận đúng loại Intel ME (Consumer / Corporate) và dòng chipset H / LP trên nhiều đời máy hơn, không còn gắn nhầm Corporate cho gói ME \"Non-vPro\".\n- Giao diện tiếng Anh: hết chữ tiếng Việt lọt ra ở các tab hãng, hộp thoại Dựng lại BIOS, thông báo lỗi và nhật ký.\n- Giao diện mượt hơn: \"Dựng lại BIOS\" lên đầu danh sách chức năng tab Apple; chuyển tab, đổi ngôn ngữ và sáng / tối nhanh hơn, không còn khựng khi bấm ngay lúc vừa mở app.",
-    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.38/BiosMaster.exe",
-    "sha256": "5113b139bfd8dfd208496b24684d89503f759d6467c4cb580ac2cfe9c19997c7",
-    "size": 26618880,
-    "notes_en": "- Apple tab: new MacBook BIOS Rebuild — repair a damaged BIOS from a donor image of the same board while keeping the machine's own serial number / data, plus Clean ME with Intel FIT; offline and online donor repositories.\n- BIOS Rebuild on Intel ME 13–14 machines: the board configuration is kept, so the machine no longer loses its TPM after flashing.\n- Intel ME type (Consumer / Corporate) and the H / LP chipset line are detected correctly on more generations; \"Non-vPro\" ME packages are no longer labelled Corporate.\n- English UI: no more Vietnamese text leaking into the vendor tabs, BIOS Rebuild dialogs, error messages and logs.\n- Smoother UI: \"Rebuild BIOS\" is now first in the Apple tab function list; switching tabs, language and light / dark mode is faster, with no more stutter when clicking right after the app opens."
+    "version": "1.3.39",
+    "date": "2027-01-02",
+    "notes": "- Bơm firmware EC / KBC vào BIOS (tab Tách EC) và khối TPM 2.0 / Intel PTT mới: xem trạng thái, chuyển sang PTT, khôi phục TPM từ dump gốc của máy.\n- Dựng BIOS: sửa lỗi bỏ tích Giữ NVRAM mà file xuất vẫn giữ NVRAM cũ; tự sửa phân vùng EFS hỏng (CSME 15+) và lỗi cấu hình khi đóng gói Intel FIT.\n- Tab AMI / OEM: hỗ trợ laptop Razer, dựng lại từ gói BIOS hãng đúng chuẩn và có chế độ Clean ME đầy đủ bằng Intel FIT.\n- Ô chọn Intel FIT đánh dấu rõ bản [Khuyên dùng - Khớp] / (Dự phòng); sửa nhiều lỗi nhỏ về giao diện.",
+    "url": "https://github.com/Hotrovanthinh/biosmaster-releases/releases/download/v1.3.39/BiosMaster.exe",
+    "sha256": "f1f1e63edb57fd630c8aacc4772047961917b12cd8d3b238e71da9e279606715",
+    "size": 26837504,
+    "notes_en": "- Inject EC / KBC firmware into a BIOS (Extract EC tab) and a new TPM 2.0 / Intel PTT tool: view the state, switch to PTT, restore the TPM from the machine's original dump.\n- Build BIOS: fixed unticking Keep NVRAM still leaving the old NVRAM in the output; automatic repair of a damaged EFS partition (CSME 15+) and of configuration errors when Intel FIT rebuilds.\n- AMI / OEM tab: Razer laptop support, correct rebuild from the vendor BIOS package and a Full Clean ME mode with Intel FIT.\n- The Intel FIT list now marks [Recommended - Match] / (Backup) versions; many small UI fixes."
   }
 }
